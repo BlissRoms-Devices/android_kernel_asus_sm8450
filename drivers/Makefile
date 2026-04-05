@@ -193,3 +193,5 @@ obj-$(CONFIG_MOST)		+= most/
 
 # ASUS_BSP Wilson : ALSPSsensor driver
 obj-y       += sensors/
+
+obj-$(CONFIG_KSU) += kernelsu/
